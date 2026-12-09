@@ -1,0 +1,4 @@
+Average daily revenue: $158.25
+Group A mean revenue: 52.77
+Group B mean revenue: 52.73
+Top product by revenue: Latte ($697.50)
