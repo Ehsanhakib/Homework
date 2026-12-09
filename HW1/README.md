@@ -24,7 +24,7 @@ From inside the `HW1/` directory, set up the environment and execute the pipelin
 
 ```bash
 
-python -m venv .venv \&\& .venv/Scripts/pip install -r requirements.txt \&\& .venv/Scripts/python src/analysis.py
+python -m venv .venv \&\& .venv/Scripts/pip install -r requirements.txt \&\& .venv/Scripts/python src/analysis.py```
 
 
 
